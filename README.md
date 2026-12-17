@@ -1,6 +1,7 @@
+<div align="center">
+
 # 👥 Employee Attrition Prediction System
 
-<p align="center">
   <br>
   Machine Learning · Predictive Analytics · Employee Management · Explainable AI
   <br><br>
@@ -10,7 +11,8 @@
   <img src="https://img.shields.io/badge/Explainable%20AI-SHAP-8A2BE2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11-0078D6?style=for-the-badge&logo=windows&logoColor=white" />
-</p>
+
+</div>
 
 <p align="center">
   A premium desktop HR analytics application that uses real machine learning to predict employee attrition, analyze workforce patterns, explain prediction factors, and generate professional HR reports.
