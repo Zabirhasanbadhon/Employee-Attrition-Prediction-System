@@ -1,0 +1,12 @@
+{
+  "dataset_path": "D:/My Projects/Employee Attrition Prediction System/dataset/WA_Fn-UseC_-HR-Employee-Attrition.csv",
+  "model_path": "c:\\Users\\ZaBir HaSan\\Desktop\\Employee Attrition Prediction System\\models\\best_model.pkl",
+  "pipeline_path": "c:\\Users\\ZaBir HaSan\\Desktop\\Employee Attrition Prediction System\\models\\preprocessing_pipeline.pkl",
+  "metadata_path": "c:\\Users\\ZaBir HaSan\\Desktop\\Employee Attrition Prediction System\\models\\model_metadata.json",
+  "export_dir": "c:\\Users\\ZaBir HaSan\\Desktop\\Employee Attrition Prediction System\\reports",
+  "prediction_threshold": 0.5,
+  "risk_low": 0.33,
+  "risk_high": 0.66,
+  "theme": "dark",
+  "primary_model": "RandomForest"
+}

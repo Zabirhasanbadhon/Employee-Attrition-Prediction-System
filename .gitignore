@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+dataset/*.csv
+models/*.pkl
+models/*.json
+database/*.db
+logs/*.log
+reports/*.pdf
+reports/*.csv
+.DS_Store
+*.pyc
